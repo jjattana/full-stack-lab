@@ -1,0 +1,106 @@
+[
+  {
+    "title": "CEO/Chair of Board",
+    "description": "A chief executive officer, the highest-ranking person in a company or other institution, ultimately responsible for making managerial decisions."
+  },
+  {
+    "title": "COO/VP Operations",
+    "description": "The chief operating officer (COO) is responsible for executing and implementing the operational directives set by the CEO and the board of directors."
+  },
+  {
+    "title": "CFO/VP Administration",
+    "description": "A chief financial officer, a senior executive with responsibility for the financial affairs of a corporation. The VP of administration directs all administrative functions of the corporation."
+  },
+  {
+    "title": "CIO",
+    "description": "The Chief Information Officer (CIO) is the senior executive responsible for IT systems that support the organization’s goals."
+  },
+  {
+    "title": "VP Client Services",
+    "description": "Responsible for consumer and commercial banking, lending, investing, risk management, and marketing services to help customers meet their financial goals."
+  },
+  {
+    "title": "VP Marketing",
+    "description": "Responsible for the overall strategic marketing plans to attract potential customers and retain existing ones."
+  },
+  {
+    "title": "Director Human Resources",
+    "description": "Manages recruitment, staffing, employment law, performance management, employee relations, and compensation and benefits."
+  },
+  {
+    "title": "Director Financial and Audit Services",
+    "description": "Ensures the company is compliant with laws, regulations, and professional standards relevant to its industry."
+  },
+  {
+    "title": "Director Legal Services/General Counsel",
+    "description": "Senior executive managing legal affairs for the company."
+  },
+  {
+    "title": "Director Information Technology",
+    "description": "Oversees IT infrastructure, operations, and services that enable access to data and systems."
+  },
+  {
+    "title": "Director Information Security and CISO",
+    "description": "Responsible for establishing and maintaining the organization's security vision, strategy, and program to protect information assets."
+  },
+  {
+    "title": "Director Accounting",
+    "description": "Oversees the analysis and reconciliation of accounts and development of accounting policies and controls."
+  },
+  {
+    "title": "Director Physical Security",
+    "description": "Responsible for physical security operations, technology, and policies across the organization."
+  },
+  {
+    "title": "Manager, Business Continuity and Disaster Recovery",
+    "description": "Develops and implements strategies and procedures for business continuity and disaster recovery."
+  },
+  {
+    "title": "Manager, Internal Audit",
+    "description": "Conducts audits including risk and control management, ensuring compliance across company systems."
+  },
+  {
+    "title": "Manager, Security Architecture",
+    "description": "Designs and oversees implementation of secure systems, ensuring compliance with policies and resistance to threats."
+  },
+  {
+    "title": "Manager, Operational Risk",
+    "description": "Monitors and mitigates operational risks to protect the organization."
+  },
+  {
+    "title": "Manager, Purchasing",
+    "description": "Leads global procurement efforts to maximize supplier value."
+  },
+  {
+    "title": "Manager, Customer Experience and Community Engagement",
+    "description": "Improves customer interactions to increase satisfaction and loyalty."
+  },
+  {
+    "title": "Manager of Sales",
+    "description": "Leads a sales team, sets goals, provides training, and analyzes performance data."
+  },
+  {
+    "title": "Manager of Marketing",
+    "description": "Develops and executes strategic marketing plans to attract and retain customers."
+  },
+  {
+    "title": "Manager, IT End User Service Desk",
+    "description": "Manages daily operations of the service desk and ensures continuous improvement."
+  },
+  {
+    "title": "Manager, End User Computing",
+    "description": "Provides support for all end-user computing services across the organization."
+  },
+  {
+    "title": "Manager, IT Telecom and Infrastructure",
+    "description": "Oversees infrastructure and telecom support, ensuring service needs are met."
+  },
+  {
+    "title": "Manager, Data Center and Hosting Services",
+    "description": "Manages data center operations, cloud service contracts, and ensures data availability."
+  },
+  {
+    "title": "Manager, Risk Management",
+    "description": "Identifies, assesses, and mitigates risks to protect the organization’s assets and operations."
+  }
+]
